@@ -4,27 +4,45 @@
     "slug": "google-auth",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "googleauthapp",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
+
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.well034.googleauth"
     },
+
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.well034.googleauth"
     },
+
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+
+    "extra": {
+      "eas": {
+        "projectId": "54037534-a1ba-4575-9a95-afd5b5726949"
+      }
+    },
+
+    "plugins": [
+      "expo-web-browser",
+      ["@react-native-google-signin/google-signin"]
+    ]
   }
 }
